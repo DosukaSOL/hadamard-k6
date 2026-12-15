@@ -1,0 +1,13 @@
+Output of analysis/calibrate.py 600 (15 Dec 2026).  log2E is the class-independent estimate of search/estimate.py.
+
+n 599 (order 2396, solved by Hanson with this structure)   K0 = Z_9 x Z_11, U = <(-1, 1), (1, 3)>, 15 orbits/coset
+  112 admissible type-3 coset-sum patterns, 45 independent lag classes
+  best patterns:  space 2^235.5  log2E -51.7
+                  space 2^236.5  log2E -52.6
+  -> the estimator is at least ~50 bits too pessimistic here: this structure does contain a solution.
+
+n 719 (order 2876, open)   K0 = Z_7 x Z_17, U = <(2, 1), (1, 4)>, 15 orbits/coset
+  104 admissible type-3 coset-sum patterns, 45 independent lag classes
+  best patterns:  [X c=1 (row sum 6), Y2 c=1 (10), Z2 c=-7 (-38), W c=-7 (-36)]   space 2^233.0  log2E -46.9
+                  [X c=1 (6), Y4 c=5 (38), Z4 c=-3 (-10), W c=-7 (-36)]           space 2^233.0  log2E -46.9
+  -> on this (crude) scale the open order 2876 looks no worse than the solved order 2396.

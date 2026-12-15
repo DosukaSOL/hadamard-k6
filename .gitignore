@@ -1,0 +1,4 @@
+scratch/
+search/engine
+__pycache__/
+*.pyc
